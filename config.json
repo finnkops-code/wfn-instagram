@@ -1,0 +1,319 @@
+{
+  "site_url": "https://worldfootballnews.org/",
+  "site_label": "WORLDFOOTBALLNEWS.ORG",
+  "timezone": "Europe/Amsterdam",
+  "max_posts_per_day": 3,
+  "min_posts_per_day": 3,
+  "hard_max_posts_per_day": 3,
+  "min_minutes_between_posts": 60,
+  "max_article_age_hours": 72,
+  "fallback_article_age_hours": 72,
+  "title_max_chars": 70,
+  "graph_api_version": "v23.0",
+  "image_base_url": "https://raw.githubusercontent.com/finnkops-code/wfn-instagram/main/posts/",
+  "design_variant": "A",
+  "post_to_facebook": true,
+  "tag_players": false,
+  "tag_min_followers": 20000,
+  "must_post_score": 70,
+  "breaking_score": 80,
+  "reserve_last_slot_until": "00:00",
+  "prime_time_bonus": 8,
+  "window_late_minutes": 90,
+  "local_active": [
+    "07:00",
+    "23:00"
+  ],
+  "local_prime": [
+    [
+      "07:00",
+      "09:30"
+    ],
+    [
+      "12:00",
+      "14:00"
+    ],
+    [
+      "18:00",
+      "22:30"
+    ]
+  ],
+  "default_audience_timezone": "Europe/London",
+  "follow_line": "Follow for daily football news from leagues all over the world ⚽🌍",
+  "base_hashtags": [
+    "#football",
+    "#worldfootballnews",
+    "#footballnews",
+    "#soccer"
+  ],
+  "league_hashtags": {
+    "premier-league": [
+      "#PremierLeague",
+      "#EPL"
+    ],
+    "la-liga": [
+      "#LaLiga"
+    ],
+    "serie-a": [
+      "#SerieA",
+      "#Calcio"
+    ],
+    "bundesliga": [
+      "#Bundesliga"
+    ],
+    "ligue-1": [
+      "#Ligue1"
+    ],
+    "eredivisie": [
+      "#Eredivisie",
+      "#voetbal"
+    ],
+    "primeira-liga": [
+      "#LigaPortugal"
+    ],
+    "championship": [
+      "#EFL",
+      "#Championship"
+    ],
+    "belgian-pro-league": [
+      "#JupilerProLeague"
+    ],
+    "super-lig": [
+      "#SüperLig"
+    ],
+    "scottish-premiership": [
+      "#ScottishPremiership",
+      "#SPFL"
+    ],
+    "mls": [
+      "#MLS"
+    ],
+    "liga-mx": [
+      "#LigaMX"
+    ],
+    "brasileirao": [
+      "#Brasileirão"
+    ],
+    "argentine-primera-division": [
+      "#LigaProfesional"
+    ],
+    "saudi-pro-league": [
+      "#SaudiProLeague"
+    ],
+    "j1-league": [
+      "#JLeague",
+      "#Jリーグ"
+    ],
+    "a-league-men": [
+      "#ALeague"
+    ],
+    "south-african-premiership": [
+      "#PSL",
+      "#BetwayPrem"
+    ],
+    "womens-super-league": [
+      "#WSL",
+      "#WomensFootball"
+    ],
+    "nwsl": [
+      "#NWSL",
+      "#WomensSoccer"
+    ],
+    "liga-f": [
+      "#LigaF",
+      "#WomensFootball"
+    ],
+    "womens-champions-league": [
+      "#UWCL",
+      "#WomensFootball"
+    ],
+    "champions-league": [
+      "#UCL",
+      "#ChampionsLeague"
+    ],
+    "europa-league": [
+      "#UEL",
+      "#EuropaLeague"
+    ],
+    "conference-league": [
+      "#UECL"
+    ],
+    "copa-libertadores": [
+      "#Libertadores"
+    ],
+    "world-cup": [
+      "#WorldCup"
+    ],
+    "nations-league": [
+      "#NationsLeague"
+    ],
+    "africa-cup-of-nations": [
+      "#AFCON"
+    ],
+    "football-news": [
+      "#Fußball",
+      "#futbol"
+    ]
+  },
+  "league_labels": {
+    "premier-league": "PREMIER LEAGUE",
+    "la-liga": "LA LIGA",
+    "serie-a": "SERIE A",
+    "bundesliga": "BUNDESLIGA",
+    "ligue-1": "LIGUE 1",
+    "eredivisie": "EREDIVISIE",
+    "primeira-liga": "PRIMEIRA LIGA",
+    "championship": "CHAMPIONSHIP",
+    "belgian-pro-league": "PRO LEAGUE",
+    "super-lig": "SÜPER LIG",
+    "scottish-premiership": "PREMIERSHIP",
+    "mls": "MLS",
+    "liga-mx": "LIGA MX",
+    "brasileirao": "BRASILEIRÃO",
+    "argentine-primera-division": "PRIMERA DIVISIÓN",
+    "saudi-pro-league": "SAUDI PRO LEAGUE",
+    "j1-league": "J1 LEAGUE",
+    "a-league-men": "A-LEAGUE",
+    "south-african-premiership": "SA PREMIERSHIP",
+    "womens-super-league": "WSL",
+    "nwsl": "NWSL",
+    "liga-f": "LIGA F",
+    "womens-champions-league": "UWCL",
+    "champions-league": "CHAMPIONS LEAGUE",
+    "europa-league": "EUROPA LEAGUE",
+    "conference-league": "CONFERENCE LEAGUE",
+    "copa-libertadores": "LIBERTADORES",
+    "world-cup": "WORLD CUP",
+    "nations-league": "NATIONS LEAGUE",
+    "africa-cup-of-nations": "AFCON",
+    "football-news": "FOOTBALL"
+  },
+  "league_timezones": {
+    "premier-league": "Europe/London",
+    "la-liga": "Europe/Madrid",
+    "serie-a": "Europe/Rome",
+    "bundesliga": "Europe/Berlin",
+    "ligue-1": "Europe/Paris",
+    "eredivisie": "Europe/Amsterdam",
+    "primeira-liga": "Europe/Lisbon",
+    "championship": "Europe/London",
+    "belgian-pro-league": "Europe/Brussels",
+    "super-lig": "Europe/Istanbul",
+    "scottish-premiership": "Europe/London",
+    "mls": "America/New_York",
+    "liga-mx": "America/Mexico_City",
+    "brasileirao": "America/Sao_Paulo",
+    "argentine-primera-division": "America/Argentina/Buenos_Aires",
+    "saudi-pro-league": "Asia/Riyadh",
+    "j1-league": "Asia/Tokyo",
+    "a-league-men": "Australia/Sydney",
+    "south-african-premiership": "Africa/Johannesburg",
+    "womens-super-league": "Europe/London",
+    "nwsl": "America/New_York",
+    "liga-f": "Europe/Madrid",
+    "womens-champions-league": "Europe/London",
+    "champions-league": "Europe/London",
+    "europa-league": "Europe/London",
+    "conference-league": "Europe/London",
+    "copa-libertadores": "America/Sao_Paulo",
+    "world-cup": "Europe/London",
+    "nations-league": "Europe/London",
+    "africa-cup-of-nations": "Africa/Lagos",
+    "football-news": "Europe/London"
+  },
+  "scoring": {
+    "base_points": 20,
+    "extra_topic_points": 5,
+    "topics": {
+      "title / trophy": {
+        "points": 45,
+        "pattern": "\\b(champions of|crowned|win(s|ning)? (the )?(title|league|cup|trophy|final)|lifts? the|seals? the title|clinch\\w*|ballon d'?or|world cup final)\\b"
+      },
+      "historic feat": {
+        "points": 35,
+        "pattern": "\\b(record|records|historic|history|first[- ]ever|youngest|oldest|milestone|unbeaten run|\\d00th goal|all[- ]time)\\b"
+      },
+      "big move": {
+        "points": 32,
+        "pattern": "\\b(signs?|signed|signing|joins|completes? (move|transfer)|record fee|transfer|leaves|retires?|retirement|sack(ed|s)?|appoint\\w*|resigns?|new (coach|manager))\\b"
+      },
+      "promotion / relegation / qualification": {
+        "points": 28,
+        "pattern": "\\b(promot(ed|ion)|relegat(ed|ion)|qualif(y|ies|ied)|knocked out|eliminat\\w*|through to|reach(es)? (the )?(semi|quarter|final|last 16))\\b"
+      },
+      "big result": {
+        "points": 22,
+        "pattern": "\\b(derby|cl[aá]sico|comeback|stoppage[- ]time|last[- ]minute|thrash\\w*|stun(s|ned)?|upset|shoot[- ]?out|goes? top)\\b"
+      },
+      "star performance": {
+        "points": 16,
+        "pattern": "\\b(hat[- ]tricks?|braces?|four goals|stunner|penalty save|debut goal)\\b"
+      },
+      "injury / ban": {
+        "points": 14,
+        "pattern": "\\b(injur\\w*|surgery|ruled out|acl|banned|suspend\\w*|doping)\\b"
+      },
+      "match report": {
+        "points": 8,
+        "pattern": "\\b(beats?|wins?|won|draws?|held|defeats?|edges?|sinks?)\\b"
+      }
+    },
+    "penalties": {
+      "youth/amateur": {
+        "points": -10,
+        "pattern": "\\b(u-?1[0-9]|u-?2[01]|academy|non-league|amateur)\\b"
+      },
+      "service/admin": {
+        "points": -12,
+        "pattern": "\\b(how to watch|tv channel|live stream|streaming|odds|betting|predictions?|predicted line-?ups?|kick-?off times?|tickets)\\b"
+      },
+      "rumour": {
+        "points": -15,
+        "pattern": "\\b(rumou?rs?|reportedly|linked with|could join|eyeing|interested in)\\b"
+      },
+      "preview": {
+        "points": -6,
+        "pattern": "\\b(preview|what to watch|set for|ahead of|things to know)\\b"
+      }
+    },
+    "most_read_bonus": 10,
+    "decay_per_hour": 0.6,
+    "same_story_min_shared_words": 3,
+    "same_story_penalty": -35,
+    "same_league_penalty": -12,
+    "rotation_days": 7,
+    "rotation_penalty": -3,
+    "random_jitter": 8,
+    "generic_words": [
+      "football",
+      "soccer",
+      "league",
+      "premier",
+      "champions",
+      "cup",
+      "club",
+      "match",
+      "win",
+      "wins",
+      "won",
+      "goal",
+      "goals",
+      "season",
+      "first",
+      "final",
+      "title",
+      "world",
+      "city",
+      "united",
+      "real",
+      "victory",
+      "late",
+      "point",
+      "points"
+    ]
+  },
+  "auto_accept_collaborators": [],
+  "weekly": {
+    "_note": "Weekly posts are not built for football yet."
+  }
+}
